@@ -1,16 +1,13 @@
-## Hi there 👋
+# Omar Jaddou
 
-<!--
-**aljaddou/aljaddou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Director of AI Search and Discoverability at Culligan International.
 
-Here are some ideas to get you started:
+I work on technical SEO, AI search, measurement and automation, mostly with Python, SQL, BigQuery and WordPress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This account holds the templates, prompts and scripts that go with my articles at [aljaddou.com](https://aljaddou.com).
+
+**Start here:** [How to Seed Your First Prompt Set](https://aljaddou.com/how-to-seed-your-first-prompt-set/)
+
+[LinkedIn](https://www.linkedin.com/in/omaraljaddou)
+
+*Personal projects. Nothing here is published on behalf of my employer.*
